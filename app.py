@@ -15,4 +15,7 @@ games = load_games()
 
 st.title("Date pricer")
 st.write(f"{len(games):,} games loaded, {games.shape[1]} columns")
-st.dataframe(games.head(20))
+park = st.selectbox("Park", sorted(games["park_name"].unique()))
+picked = games[games["park_name"] == park]
+st.write(f"{len(picked):,} games at {park}. Average index: {picked['att_index'].mean():.3f}")
+st.dataframe(picked.head(20))
