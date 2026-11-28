@@ -4,6 +4,7 @@ import pandas as pd
 import streamlit as st
 
 DATA = Path(__file__).parent / "data" / "games_weather_clean.csv"
+MIN_GAMES = 10
 
 
 @st.cache_data
@@ -29,6 +30,16 @@ picked = games[
     & (games["day_night"] == day_night)
     & (games["temp_band"] == temp_band)
 ]
+n = len(picked)
 
-st.write(f"{len(picked):,} comparable games. Average index: {picked['att_index'].mean():.3f}")
-st.dataframe(picked)
+if n == 0:
+    st.warning("No games in the data match all five choices, so there is no estimate.")
+elif n < MIN_GAMES:
+    st.warning(
+        f"Only {n} comparable games (fewer than {MIN_GAMES}). "
+        f"Their average index is {picked['att_index'].mean():.3f}, but that is too few games to rely on."
+    )
+    st.dataframe(picked)
+else:
+    st.write(f"Expected attendance index: {picked['att_index'].mean():.3f}, based on {n} comparable games.")
+    st.dataframe(picked)
