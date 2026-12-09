@@ -38,11 +38,33 @@ The page says which step it used ("Step 4 of 6") and how many games are behind t
 
 Result on 9 December 2026, all parks, 2,390 games: the tool's average miss was 15.7 index points and the park-month average's was 19.0, an improvement of 3.3 points. The pass mark, set before the test was run, was 0.7 points. Every game's prediction is in `heldout_2024_results.csv`.
 
+## Use your own game log
+
+Upload a CSV file in the box at the top of the page. The tool then asks which of your columns is which.
+
+Your file must have:
+
+- a game date
+- a park or venue name
+- attendance
+
+Your file may also have:
+
+- day or night
+- the daily high temperature in °F
+- a season label, if your league's season runs across two calendar years
+
+From these the tool works out the month, the weekday and the attendance index. If your file has no season column, each game's season is the year in its date. If it has no day or night or no temperature, the tool still runs, says that estimates ignore that input, and switches that choice off. If a required column is missing, the tool stops and says which one.
+
+Three small test files are in `test_files`. To check the loader against them:
+
+       uv run python test_loader.py
+
 ## Status (9 December 2026)
 
-Working: loads 34,877 games (2008 to 2024, 30 parks); five inputs; the six-step rule above; the held-out 2024 test.
+Working: loads 34,877 games (2008 to 2024, 30 parks); five inputs; the six-step rule above; the held-out 2024 test; loading another analyst's game log.
 
-Not built yet: the loader for another analyst's game log, and the full documentation.
+Not done yet: a test by an outside person on a game log I did not clean, and the full documentation of limitations.
 
 ## Data
 
