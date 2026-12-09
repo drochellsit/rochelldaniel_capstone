@@ -1,0 +1,647 @@
+game_date,venue,crowd,day_night,tmax_f
+2022-04-07,Angel Stadium,44723.0,N,100.94
+2022-04-08,Angel Stadium,42719.0,N,102.02
+2022-04-09,Angel Stadium,36139.0,N,82.04
+2022-04-10,Angel Stadium,41253.0,D,71.06
+2022-04-11,Angel Stadium,20480.0,N,71.06
+2022-04-12,Angel Stadium,16132.0,D,71.96
+2022-04-14,American Family Field (Miller Park),42794.0,D,46.94
+2022-04-15,American Family Field (Miller Park),26874.0,N,48.02
+2022-04-16,American Family Field (Miller Park),26356.0,N,46.04
+2022-04-17,American Family Field (Miller Park),23001.0,D,39.02
+2022-04-18,American Family Field (Miller Park),21512.0,N,41.0
+2022-04-19,American Family Field (Miller Park),22747.0,N,50.0
+2022-04-20,American Family Field (Miller Park),20790.0,D,51.08
+2022-04-22,Angel Stadium,31679.0,N,68.0
+2022-04-23,Angel Stadium,43883.0,N,80.06
+2022-04-24,Angel Stadium,41984.0,D,89.06
+2022-04-25,American Family Field (Miller Park),21186.0,N,53.06
+2022-04-25,Angel Stadium,23099.0,N,89.06
+2022-04-26,Angel Stadium,22551.0,N,80.96
+2022-04-27,Angel Stadium,28557.0,N,73.04
+2022-04-28,Angel Stadium,18826.0,D,69.98
+2022-04-29,American Family Field (Miller Park),29062.0,N,55.04
+2022-04-30,American Family Field (Miller Park),37263.0,N,57.92
+2022-05-01,American Family Field (Miller Park),35137.0,D,55.94
+2022-05-03,American Family Field (Miller Park),21961.0,N,46.94
+2022-05-04,American Family Field (Miller Park),25413.0,N,51.08
+2022-05-05,American Family Field (Miller Park),21715.0,D,53.06
+2022-05-06,Angel Stadium,41923.0,N,75.92
+2022-05-07,Angel Stadium,30666.0,N,75.02
+2022-05-08,Angel Stadium,32337.0,D,71.06
+2022-05-09,Angel Stadium,19537.0,N,69.08
+2022-05-10,Angel Stadium,39313.0,N,71.96
+2022-05-11,Angel Stadium,21045.0,D,71.06
+2022-05-16,American Family Field (Miller Park),25880.0,N,78.98
+2022-05-17,American Family Field (Miller Park),28910.0,N,60.980000000000004
+2022-05-18,American Family Field (Miller Park),27014.0,D,55.04
+2022-05-20,American Family Field (Miller Park),29609.0,N,80.06
+2022-05-20,Angel Stadium,32422.0,N,68.0
+2022-05-21,American Family Field (Miller Park),34837.0,N,64.04
+2022-05-21,Angel Stadium,39045.0,N,73.04
+2022-05-22,American Family Field (Miller Park),39822.0,D,64.04
+2022-05-22,Angel Stadium,40042.0,D,75.92
+2022-05-24,Angel Stadium,23791.0,N,73.94
+2022-05-25,Angel Stadium,22950.0,N,73.94
+2022-05-26,Angel Stadium,28228.0,N,75.02
+2022-05-27,Angel Stadium,44641.0,N,75.02
+2022-05-28,Angel Stadium,34005.0,N,69.98
+2022-05-29,Angel Stadium,36568.0,D,73.94
+2022-06-02,American Family Field (Miller Park),21451.0,N,78.08
+2022-06-03,American Family Field (Miller Park),30019.0,N,78.98
+2022-06-04,American Family Field (Miller Park),37376.0,D,69.08
+2022-06-05,American Family Field (Miller Park),32285.0,D,64.94
+2022-06-06,Angel Stadium,29395.0,N,80.06
+2022-06-07,American Family Field (Miller Park),27109.0,N,66.02
+2022-06-07,Angel Stadium,27627.0,N,78.98
+2022-06-08,American Family Field (Miller Park),29353.0,N,60.980000000000004
+2022-06-08,Angel Stadium,26587.0,N,78.98
+2022-06-09,American Family Field (Miller Park),27306.0,D,80.06
+2022-06-09,Angel Stadium,28595.0,N,80.96
+2022-06-10,Angel Stadium,31499.0,N,82.94
+2022-06-11,Angel Stadium,36408.0,N,84.02
+2022-06-12,Angel Stadium,36598.0,D,78.98
+2022-06-20,American Family Field (Miller Park),28100.0,N,93.91999999999999
+2022-06-20,Angel Stadium,22234.0,N,96.98
+2022-06-21,American Family Field (Miller Park),30208.0,N,100.03999999999999
+2022-06-21,Angel Stadium,20189.0,N,86.0
+2022-06-22,American Family Field (Miller Park),27986.0,N,87.08000000000001
+2022-06-22,Angel Stadium,34792.0,N,91.03999999999999
+2022-06-23,American Family Field (Miller Park),32550.0,D,75.02
+2022-06-24,American Family Field (Miller Park),32166.0,N,87.98
+2022-06-24,Angel Stadium,35704.0,N,93.02
+2022-06-25,American Family Field (Miller Park),34768.0,D,75.02
+2022-06-25,Angel Stadium,35466.0,N,89.96000000000001
+2022-06-26,American Family Field (Miller Park),35503.0,D,80.06
+2022-06-26,Angel Stadium,26489.0,D,86.0
+2022-06-27,Angel Stadium,21973.0,N,91.94
+2022-06-28,Angel Stadium,23979.0,N,89.06
+2022-06-29,Angel Stadium,27612.0,N,84.91999999999999
+2022-07-04,American Family Field (Miller Park),41981.0,D,87.98
+2022-07-05,American Family Field (Miller Park),30561.0,N,82.04
+2022-07-06,American Family Field (Miller Park),32696.0,D,73.04
+2022-07-08,American Family Field (Miller Park),29471.0,N,71.96
+2022-07-09,American Family Field (Miller Park),35384.0,D,75.02
+2022-07-10,American Family Field (Miller Park),32967.0,D,80.96
+2022-07-12,Angel Stadium,27180.0,N,77.0
+2022-07-13,Angel Stadium,27803.0,N,84.02
+2022-07-14,Angel Stadium,34496.0,N,78.08
+2022-07-15,Angel Stadium,44648.0,N,82.94
+2022-07-16,Angel Stadium,44728.0,N,82.94
+2022-07-22,American Family Field (Miller Park),33357.0,N,91.03999999999999
+2022-07-23,American Family Field (Miller Park),31694.0,N,89.96000000000001
+2022-07-24,American Family Field (Miller Park),36465.0,D,87.08000000000001
+2022-07-25,American Family Field (Miller Park),25194.0,N,75.92
+2022-07-26,American Family Field (Miller Park),28596.0,N,78.98
+2022-07-27,American Family Field (Miller Park),35914.0,D,86.0
+2022-07-28,Angel Stadium,29718.0,N,84.91999999999999
+2022-07-29,Angel Stadium,29906.0,N,82.94
+2022-07-30,Angel Stadium,32968.0,N,89.06
+2022-07-31,Angel Stadium,29257.0,D,87.98
+2022-08-02,Angel Stadium,22920.0,N,89.96000000000001
+2022-08-03,Angel Stadium,25190.0,N,84.91999999999999
+2022-08-04,Angel Stadium,23849.0,D,86.0
+2022-08-05,American Family Field (Miller Park),33239.0,N,80.96
+2022-08-06,American Family Field (Miller Park),35784.0,N,91.03999999999999
+2022-08-07,American Family Field (Miller Park),40063.0,D,84.91999999999999
+2022-08-09,American Family Field (Miller Park),30030.0,N,73.94
+2022-08-10,American Family Field (Miller Park),30644.0,D,87.08000000000001
+2022-08-12,Angel Stadium,33459.0,N,93.91999999999999
+2022-08-13,Angel Stadium,43027.0,N,93.02
+2022-08-14,Angel Stadium,27515.0,D,91.03999999999999
+2022-08-15,American Family Field (Miller Park),27084.0,N,77.0
+2022-08-15,Angel Stadium,23096.0,N,89.06
+2022-08-16,American Family Field (Miller Park),32948.0,N,75.92
+2022-08-16,Angel Stadium,20294.0,N,93.02
+2022-08-17,American Family Field (Miller Park),30259.0,N,78.98
+2022-08-17,Angel Stadium,19550.0,D,93.02
+2022-08-18,American Family Field (Miller Park),37403.0,D,84.91999999999999
+2022-08-26,American Family Field (Miller Park),33549.0,N,75.02
+2022-08-27,American Family Field (Miller Park),40901.0,N,77.0
+2022-08-28,American Family Field (Miller Park),39035.0,D,84.02
+2022-08-29,American Family Field (Miller Park),23009.0,N,84.91999999999999
+2022-08-29,Angel Stadium,44537.0,N,86.0
+2022-08-30,American Family Field (Miller Park),24764.0,N,80.96
+2022-08-30,Angel Stadium,42684.0,N,93.91999999999999
+2022-08-31,American Family Field (Miller Park),25240.0,D,86.0
+2022-08-31,Angel Stadium,43555.0,N,102.91999999999999
+2022-09-02,Angel Stadium,22464.0,N,96.08000000000001
+2022-09-03,Angel Stadium,38244.0,N,102.91999999999999
+2022-09-04,Angel Stadium,28179.0,D,111.02
+2022-09-05,Angel Stadium,19518.0,N,100.03999999999999
+2022-09-06,Angel Stadium,20002.0,N,96.08000000000001
+2022-09-07,Angel Stadium,15756.0,D,98.96000000000001
+2022-09-09,American Family Field (Miller Park),33660.0,N,84.91999999999999
+2022-09-10,American Family Field (Miller Park),34615.0,N,82.04
+2022-09-11,American Family Field (Miller Park),42482.0,D,66.02
+2022-09-16,American Family Field (Miller Park),36011.0,N,82.94
+2022-09-16,Angel Stadium,37480.0,N,82.04
+2022-09-17,American Family Field (Miller Park),41210.0,N,84.91999999999999
+2022-09-17,Angel Stadium,35538.0,N,78.98
+2022-09-18,American Family Field (Miller Park),35964.0,D,84.02
+2022-09-18,Angel Stadium,24929.0,D,78.98
+2022-09-19,American Family Field (Miller Park),25671.0,N,75.92
+2022-09-19,Angel Stadium,15594.0,D,82.94
+2022-09-20,American Family Field (Miller Park),26319.0,N,80.06
+2022-09-21,American Family Field (Miller Park),25204.0,D,80.06
+2022-09-27,American Family Field (Miller Park),29341.0,N,57.92
+2022-09-27,Angel Stadium,19374.0,N,93.02
+2022-09-28,American Family Field (Miller Park),28835.0,N,57.92
+2022-09-28,Angel Stadium,23573.0,N,89.96000000000001
+2022-09-29,American Family Field (Miller Park),23122.0,N,60.980000000000004
+2022-09-29,Angel Stadium,31293.0,N,82.94
+2022-09-30,American Family Field (Miller Park),31945.0,N,64.94
+2022-09-30,Angel Stadium,32939.0,N,78.98
+2022-10-01,American Family Field (Miller Park),30686.0,N,66.02
+2022-10-01,Angel Stadium,32472.0,N,78.08
+2022-10-02,American Family Field (Miller Park),31053.0,D,62.059999999999995
+2022-10-02,Angel Stadium,26041.0,D,82.04
+2022-10-03,American Family Field (Miller Park),18612.0,N,64.94
+2022-10-04,American Family Field (Miller Park),19611.0,N,73.94
+2022-10-05,American Family Field (Miller Park),18765.0,D,75.92
+2023-04-03,American Family Field (Miller Park),42017.0,D,59.0
+2023-04-04,American Family Field (Miller Park),19412.0,N,57.92
+2023-04-05,American Family Field (Miller Park),18387.0,D,69.98
+2023-04-07,American Family Field (Miller Park),28459.0,N,41.0
+2023-04-07,Angel Stadium,44735.0,N,73.94
+2023-04-08,American Family Field (Miller Park),43077.0,N,62.059999999999995
+2023-04-08,Angel Stadium,44534.0,N,73.04
+2023-04-09,American Family Field (Miller Park),27701.0,D,68.0
+2023-04-09,Angel Stadium,31092.0,D,78.08
+2023-04-10,Angel Stadium,19557.0,N,77.0
+2023-04-11,Angel Stadium,27390.0,N,71.96
+2023-04-12,Angel Stadium,17780.0,D,64.94
+2023-04-21,American Family Field (Miller Park),24976.0,N,60.980000000000004
+2023-04-21,Angel Stadium,44741.0,N,89.96000000000001
+2023-04-22,American Family Field (Miller Park),31965.0,N,46.94
+2023-04-22,Angel Stadium,44148.0,N,84.02
+2023-04-23,American Family Field (Miller Park),26939.0,D,42.08
+2023-04-23,Angel Stadium,36016.0,D,71.06
+2023-04-24,American Family Field (Miller Park),23201.0,N,51.08
+2023-04-24,Angel Stadium,23814.0,N,71.96
+2023-04-25,American Family Field (Miller Park),24924.0,N,44.96
+2023-04-25,Angel Stadium,26971.0,N,73.04
+2023-04-26,American Family Field (Miller Park),25847.0,D,46.04
+2023-04-26,Angel Stadium,24524.0,N,80.06
+2023-04-27,Angel Stadium,21741.0,D,73.04
+2023-04-28,American Family Field (Miller Park),24787.0,N,60.980000000000004
+2023-04-29,American Family Field (Miller Park),39198.0,N,55.04
+2023-04-30,American Family Field (Miller Park),33557.0,D,44.96
+2023-05-05,Angel Stadium,39073.0,N,68.0
+2023-05-06,Angel Stadium,37409.0,N,69.98
+2023-05-07,Angel Stadium,41641.0,D,71.96
+2023-05-08,American Family Field (Miller Park),22847.0,N,53.06
+2023-05-08,Angel Stadium,26064.0,N,71.06
+2023-05-09,American Family Field (Miller Park),23874.0,N,64.94
+2023-05-09,Angel Stadium,29018.0,N,69.98
+2023-05-10,American Family Field (Miller Park),30112.0,D,71.06
+2023-05-10,Angel Stadium,20420.0,D,69.98
+2023-05-12,American Family Field (Miller Park),24900.0,N,69.08
+2023-05-13,American Family Field (Miller Park),35766.0,N,60.980000000000004
+2023-05-14,American Family Field (Miller Park),33188.0,D,55.04
+2023-05-19,Angel Stadium,31079.0,N,69.08
+2023-05-20,Angel Stadium,35688.0,N,75.02
+2023-05-21,Angel Stadium,42138.0,D,75.92
+2023-05-22,American Family Field (Miller Park),22583.0,N,71.96
+2023-05-22,Angel Stadium,25314.0,N,71.96
+2023-05-23,American Family Field (Miller Park),23062.0,N,78.08
+2023-05-23,Angel Stadium,25798.0,N,66.92
+2023-05-24,American Family Field (Miller Park),28262.0,D,62.059999999999995
+2023-05-24,Angel Stadium,26596.0,N,69.98
+2023-05-25,American Family Field (Miller Park),24536.0,N,57.02
+2023-05-26,American Family Field (Miller Park),30347.0,N,64.94
+2023-05-26,Angel Stadium,32130.0,N,68.0
+2023-05-27,American Family Field (Miller Park),39269.0,D,71.06
+2023-05-27,Angel Stadium,38131.0,N,71.96
+2023-05-28,American Family Field (Miller Park),34581.0,D,73.94
+2023-05-28,Angel Stadium,36345.0,D,69.08
+2023-06-06,American Family Field (Miller Park),22535.0,N,69.98
+2023-06-06,Angel Stadium,27716.0,N,69.98
+2023-06-07,American Family Field (Miller Park),22320.0,N,66.92
+2023-06-07,Angel Stadium,28817.0,N,71.96
+2023-06-08,American Family Field (Miller Park),27318.0,D,69.98
+2023-06-08,Angel Stadium,28179.0,N,75.02
+2023-06-09,American Family Field (Miller Park),30657.0,N,73.94
+2023-06-09,Angel Stadium,36064.0,N,71.06
+2023-06-10,American Family Field (Miller Park),35157.0,D,86.0
+2023-06-10,Angel Stadium,38454.0,N,71.06
+2023-06-11,American Family Field (Miller Park),31363.0,D,55.94
+2023-06-11,Angel Stadium,39405.0,D,71.06
+2023-06-16,American Family Field (Miller Park),25586.0,N,64.94
+2023-06-17,American Family Field (Miller Park),37283.0,D,77.0
+2023-06-18,American Family Field (Miller Park),38073.0,D,75.02
+2023-06-19,American Family Field (Miller Park),24257.0,N,80.96
+2023-06-20,American Family Field (Miller Park),27048.0,N,77.0
+2023-06-20,Angel Stadium,44703.0,N,78.98
+2023-06-21,American Family Field (Miller Park),31397.0,D,84.02
+2023-06-21,Angel Stadium,44760.0,N,80.06
+2023-06-26,Angel Stadium,28554.0,N,77.0
+2023-06-27,Angel Stadium,33637.0,N,77.0
+2023-06-28,Angel Stadium,29861.0,N,75.02
+2023-06-29,Angel Stadium,27630.0,D,80.06
+2023-06-30,Angel Stadium,34957.0,N,82.04
+2023-07-01,Angel Stadium,44472.0,N,80.06
+2023-07-02,Angel Stadium,29167.0,D,82.04
+2023-07-03,American Family Field (Miller Park),43209.0,D,82.94
+2023-07-04,American Family Field (Miller Park),41133.0,D,89.96000000000001
+2023-07-05,American Family Field (Miller Park),31285.0,N,91.03999999999999
+2023-07-06,American Family Field (Miller Park),33366.0,D,75.92
+2023-07-07,American Family Field (Miller Park),30970.0,N,75.92
+2023-07-08,American Family Field (Miller Park),39124.0,D,75.92
+2023-07-09,American Family Field (Miller Park),32848.0,D,75.02
+2023-07-14,Angel Stadium,38850.0,N,89.06
+2023-07-15,Angel Stadium,37523.0,N,82.94
+2023-07-16,Angel Stadium,34679.0,D,82.94
+2023-07-17,Angel Stadium,41180.0,N,89.06
+2023-07-18,Angel Stadium,41556.0,N,91.94
+2023-07-19,Angel Stadium,39141.0,D,93.02
+2023-07-21,American Family Field (Miller Park),37698.0,N,82.04
+2023-07-21,Angel Stadium,40309.0,N,82.04
+2023-07-22,American Family Field (Miller Park),39707.0,N,82.94
+2023-07-22,Angel Stadium,37240.0,N,82.94
+2023-07-23,American Family Field (Miller Park),38605.0,D,82.04
+2023-07-23,Angel Stadium,28385.0,D,87.08000000000001
+2023-07-24,American Family Field (Miller Park),29216.0,N,84.02
+2023-07-25,American Family Field (Miller Park),27551.0,N,91.03999999999999
+2023-07-26,American Family Field (Miller Park),38596.0,D,84.91999999999999
+2023-08-03,American Family Field (Miller Park),25930.0,N,89.06
+2023-08-03,Angel Stadium,37701.0,N,84.02
+2023-08-04,American Family Field (Miller Park),35438.0,N,80.96
+2023-08-04,Angel Stadium,34479.0,N,84.91999999999999
+2023-08-05,American Family Field (Miller Park),35250.0,N,78.08
+2023-08-05,Angel Stadium,35318.0,N,89.96000000000001
+2023-08-06,American Family Field (Miller Park),33144.0,D,77.0
+2023-08-06,Angel Stadium,29960.0,D,89.06
+2023-08-07,American Family Field (Miller Park),24759.0,N,78.98
+2023-08-07,Angel Stadium,32582.0,N,86.0
+2023-08-08,American Family Field (Miller Park),25365.0,N,86.0
+2023-08-08,Angel Stadium,31974.0,N,87.98
+2023-08-09,American Family Field (Miller Park),35173.0,D,82.04
+2023-08-09,Angel Stadium,36980.0,N,84.91999999999999
+2023-08-18,Angel Stadium,38297.0,N,89.96000000000001
+2023-08-19,Angel Stadium,27309.0,D,80.96
+2023-08-19,Angel Stadium,33803.0,N,80.96
+2023-08-22,American Family Field (Miller Park),38688.0,N,78.08
+2023-08-22,Angel Stadium,26583.0,N,87.98
+2023-08-23,American Family Field (Miller Park),38164.0,D,100.94
+2023-08-23,Angel Stadium,28776.0,D,91.03999999999999
+2023-08-23,Angel Stadium,24596.0,N,91.03999999999999
+2023-08-25,American Family Field (Miller Park),33089.0,N,77.0
+2023-08-26,American Family Field (Miller Park),39945.0,N,73.04
+2023-08-27,American Family Field (Miller Park),36528.0,D,71.96
+2023-09-01,American Family Field (Miller Park),32519.0,N,80.96
+2023-09-02,American Family Field (Miller Park),35253.0,N,89.96000000000001
+2023-09-03,American Family Field (Miller Park),33473.0,D,95.0
+2023-09-04,Angel Stadium,29214.0,N,80.06
+2023-09-05,Angel Stadium,22496.0,N,75.92
+2023-09-06,Angel Stadium,29021.0,N,82.94
+2023-09-07,Angel Stadium,24288.0,N,84.91999999999999
+2023-09-08,Angel Stadium,34209.0,N,95.0
+2023-09-09,Angel Stadium,27233.0,N,96.08000000000001
+2023-09-10,Angel Stadium,26134.0,D,95.0
+2023-09-11,American Family Field (Miller Park),21792.0,N,68.0
+2023-09-12,American Family Field (Miller Park),26466.0,N,66.92
+2023-09-13,American Family Field (Miller Park),24251.0,N,66.02
+2023-09-14,American Family Field (Miller Park),26529.0,D,69.08
+2023-09-15,American Family Field (Miller Park),35428.0,N,75.92
+2023-09-15,Angel Stadium,37822.0,N,80.06
+2023-09-16,American Family Field (Miller Park),36212.0,N,78.08
+2023-09-16,Angel Stadium,35022.0,N,73.04
+2023-09-17,American Family Field (Miller Park),31865.0,D,69.08
+2023-09-17,Angel Stadium,34943.0,D,75.92
+2023-09-25,Angel Stadium,25208.0,N,80.96
+2023-09-26,American Family Field (Miller Park),36755.0,N,71.06
+2023-09-26,Angel Stadium,26976.0,N,84.02
+2023-09-27,American Family Field (Miller Park),31256.0,N,66.92
+2023-09-27,Angel Stadium,30020.0,N,82.94
+2023-09-28,American Family Field (Miller Park),29185.0,D,68.0
+2023-09-29,American Family Field (Miller Park),39216.0,N,73.94
+2023-09-29,Angel Stadium,32333.0,N,75.02
+2023-09-30,American Family Field (Miller Park),42652.0,N,80.06
+2023-09-30,Angel Stadium,31633.0,N,73.04
+2023-10-01,American Family Field (Miller Park),42946.0,D,84.02
+2023-10-01,Angel Stadium,26539.0,D,71.96
+2024-04-02,American Family Field (Miller Park),41659.0,D,39.92
+2024-04-03,American Family Field (Miller Park),17854.0,D,41.0
+2024-04-05,American Family Field (Miller Park),23035.0,N,48.92
+2024-04-05,Angel Stadium,44714.0,N,60.980000000000004
+2024-04-06,American Family Field (Miller Park),35522.0,N,48.92
+2024-04-06,Angel Stadium,44485.0,N,64.94
+2024-04-07,American Family Field (Miller Park),25573.0,D,44.96
+2024-04-07,Angel Stadium,38917.0,D,68.0
+2024-04-08,Angel Stadium,18748.0,N,73.94
+2024-04-09,Angel Stadium,20271.0,N,84.02
+2024-04-10,Angel Stadium,16600.0,D,80.06
+2024-04-15,American Family Field (Miller Park),18396.0,N,71.06
+2024-04-16,American Family Field (Miller Park),20034.0,N,57.92
+2024-04-17,American Family Field (Miller Park),24521.0,D,66.92
+2024-04-22,Angel Stadium,26081.0,N,64.94
+2024-04-23,Angel Stadium,22803.0,N,69.98
+2024-04-24,Angel Stadium,19557.0,D,69.08
+2024-04-26,American Family Field (Miller Park),32314.0,N,53.96
+2024-04-26,Angel Stadium,31087.0,N,73.04
+2024-04-27,American Family Field (Miller Park),41620.0,N,80.06
+2024-04-27,Angel Stadium,44478.0,N,71.96
+2024-04-28,American Family Field (Miller Park),35295.0,D,62.059999999999995
+2024-04-28,Angel Stadium,38955.0,D,73.04
+2024-04-29,American Family Field (Miller Park),20395.0,N,69.98
+2024-04-29,Angel Stadium,25449.0,N,77.0
+2024-04-30,American Family Field (Miller Park),21124.0,N,69.98
+2024-04-30,Angel Stadium,23949.0,N,73.04
+2024-05-01,American Family Field (Miller Park),20132.0,D,75.92
+2024-05-01,Angel Stadium,20156.0,D,71.06
+2024-05-09,American Family Field (Miller Park),25031.0,N,53.06
+2024-05-09,Angel Stadium,23568.0,N,75.02
+2024-05-10,American Family Field (Miller Park),30104.0,N,69.98
+2024-05-10,Angel Stadium,29126.0,N,73.04
+2024-05-11,American Family Field (Miller Park),34028.0,N,62.959999999999994
+2024-05-11,Angel Stadium,31593.0,N,71.96
+2024-05-12,American Family Field (Miller Park),36865.0,D,84.02
+2024-05-12,Angel Stadium,27723.0,D,73.94
+2024-05-13,American Family Field (Miller Park),18305.0,N,78.08
+2024-05-13,Angel Stadium,22814.0,N,71.96
+2024-05-14,American Family Field (Miller Park),19532.0,N,51.98
+2024-05-14,Angel Stadium,21490.0,N,73.04
+2024-05-15,American Family Field (Miller Park),32848.0,D,60.980000000000004
+2024-05-15,Angel Stadium,21961.0,N,68.0
+2024-05-24,Angel Stadium,37618.0,N,69.98
+2024-05-25,Angel Stadium,35861.0,N,71.96
+2024-05-26,Angel Stadium,38741.0,D,71.96
+2024-05-27,American Family Field (Miller Park),41882.0,D,71.96
+2024-05-28,American Family Field (Miller Park),24076.0,N,71.06
+2024-05-28,Angel Stadium,34894.0,N,73.94
+2024-05-29,American Family Field (Miller Park),26695.0,N,62.059999999999995
+2024-05-29,Angel Stadium,34313.0,N,75.02
+2024-05-30,American Family Field (Miller Park),33219.0,D,64.94
+2024-05-30,Angel Stadium,36312.0,N,73.04
+2024-05-31,American Family Field (Miller Park),30931.0,N,75.92
+2024-06-01,American Family Field (Miller Park),36017.0,D,69.98
+2024-06-02,American Family Field (Miller Park),30442.0,D,75.02
+2024-06-03,Angel Stadium,32683.0,N,73.04
+2024-06-04,Angel Stadium,33947.0,N,75.92
+2024-06-05,Angel Stadium,31960.0,N,77.0
+2024-06-07,Angel Stadium,36534.0,N,75.02
+2024-06-08,Angel Stadium,38217.0,N,75.02
+2024-06-09,Angel Stadium,42703.0,D,75.92
+2024-06-10,American Family Field (Miller Park),24381.0,N,64.04
+2024-06-11,American Family Field (Miller Park),25253.0,N,69.08
+2024-06-12,American Family Field (Miller Park),30444.0,D,89.96000000000001
+2024-06-14,American Family Field (Miller Park),32810.0,N,73.94
+2024-06-15,American Family Field (Miller Park),38419.0,D,75.92
+2024-06-16,American Family Field (Miller Park),41676.0,D,93.02
+2024-06-17,Angel Stadium,26575.0,N,75.02
+2024-06-18,Angel Stadium,27967.0,N,78.08
+2024-06-19,Angel Stadium,28483.0,N,77.0
+2024-06-24,American Family Field (Miller Park),27924.0,N,80.06
+2024-06-24,Angel Stadium,24586.0,N,91.03999999999999
+2024-06-25,American Family Field (Miller Park),30892.0,N,91.94
+2024-06-25,Angel Stadium,26473.0,N,86.0
+2024-06-26,American Family Field (Miller Park),36552.0,D,84.91999999999999
+2024-06-26,Angel Stadium,31240.0,D,80.96
+2024-06-27,Angel Stadium,27340.0,N,82.94
+2024-06-28,American Family Field (Miller Park),39298.0,N,75.02
+2024-06-28,Angel Stadium,34381.0,N,80.96
+2024-06-29,American Family Field (Miller Park),42238.0,D,87.08000000000001
+2024-06-29,Angel Stadium,39559.0,N,84.02
+2024-06-30,American Family Field (Miller Park),42658.0,D,66.02
+2024-06-30,Angel Stadium,35061.0,D,89.06
+2024-07-08,Angel Stadium,25193.0,N,82.04
+2024-07-09,American Family Field (Miller Park),26422.0,N,80.06
+2024-07-09,Angel Stadium,23791.0,N,87.08000000000001
+2024-07-10,American Family Field (Miller Park),27294.0,N,77.0
+2024-07-10,Angel Stadium,23230.0,N,84.91999999999999
+2024-07-11,American Family Field (Miller Park),36743.0,D,75.92
+2024-07-11,Angel Stadium,26747.0,N,89.06
+2024-07-12,American Family Field (Miller Park),31967.0,N,82.04
+2024-07-12,Angel Stadium,31243.0,N,80.06
+2024-07-13,American Family Field (Miller Park),34169.0,D,84.91999999999999
+2024-07-13,Angel Stadium,43273.0,N,87.98
+2024-07-14,American Family Field (Miller Park),35040.0,D,87.98
+2024-07-14,Angel Stadium,26015.0,D,84.91999999999999
+2024-07-25,Angel Stadium,25752.0,N,95.0
+2024-07-26,American Family Field (Miller Park),30128.0,N,78.08
+2024-07-26,Angel Stadium,28722.0,N,84.91999999999999
+2024-07-27,American Family Field (Miller Park),36171.0,N,82.04
+2024-07-27,Angel Stadium,33755.0,N,84.91999999999999
+2024-07-28,American Family Field (Miller Park),32946.0,D,82.04
+2024-07-28,Angel Stadium,27016.0,D,82.94
+2024-07-29,American Family Field (Miller Park),28698.0,N,80.06
+2024-07-30,American Family Field (Miller Park),28810.0,N,87.98
+2024-07-30,Angel Stadium,25241.0,N,82.94
+2024-07-31,American Family Field (Miller Park),37111.0,D,91.03999999999999
+2024-07-31,Angel Stadium,23658.0,N,84.91999999999999
+2024-08-01,Angel Stadium,27335.0,N,84.91999999999999
+2024-08-02,Angel Stadium,37012.0,N,93.02
+2024-08-03,Angel Stadium,36377.0,N,93.91999999999999
+2024-08-04,Angel Stadium,37811.0,D,93.91999999999999
+2024-08-09,American Family Field (Miller Park),37742.0,N,71.06
+2024-08-10,American Family Field (Miller Park),38639.0,N,75.02
+2024-08-11,American Family Field (Miller Park),40049.0,D,80.06
+2024-08-12,American Family Field (Miller Park),33618.0,N,82.04
+2024-08-12,Angel Stadium,29676.0,N,87.98
+2024-08-13,American Family Field (Miller Park),29174.0,N,80.96
+2024-08-13,Angel Stadium,30982.0,N,87.98
+2024-08-14,American Family Field (Miller Park),31084.0,N,80.06
+2024-08-14,Angel Stadium,28356.0,N,87.98
+2024-08-15,American Family Field (Miller Park),40447.0,D,75.02
+2024-08-16,American Family Field (Miller Park),30346.0,N,84.91999999999999
+2024-08-16,Angel Stadium,37736.0,N,87.08000000000001
+2024-08-17,American Family Field (Miller Park),37518.0,N,82.04
+2024-08-17,Angel Stadium,37268.0,N,80.96
+2024-08-18,American Family Field (Miller Park),34483.0,D,78.08
+2024-08-18,Angel Stadium,36102.0,D,84.91999999999999
+2024-08-27,American Family Field (Miller Park),24354.0,N,93.91999999999999
+2024-08-28,American Family Field (Miller Park),23247.0,N,78.98
+2024-08-29,American Family Field (Miller Park),30920.0,D,75.92
+2024-08-30,Angel Stadium,34435.0,N,80.96
+2024-08-31,Angel Stadium,34253.0,N,84.91999999999999
+2024-09-01,Angel Stadium,39370.0,D,84.02
+2024-09-02,American Family Field (Miller Park),41731.0,D,73.94
+2024-09-03,American Family Field (Miller Park),20027.0,N,75.92
+2024-09-03,Angel Stadium,44731.0,N,93.02
+2024-09-04,American Family Field (Miller Park),20027.0,N,78.08
+2024-09-04,Angel Stadium,44822.0,N,98.06
+2024-09-06,American Family Field (Miller Park),26582.0,N,69.08
+2024-09-07,American Family Field (Miller Park),33603.0,N,62.959999999999994
+2024-09-08,American Family Field (Miller Park),42015.0,D,75.02
+2024-09-13,Angel Stadium,36226.0,N,80.06
+2024-09-14,Angel Stadium,39880.0,N,80.06
+2024-09-15,Angel Stadium,41005.0,D,78.98
+2024-09-16,American Family Field (Miller Park),28713.0,N,82.04
+2024-09-16,Angel Stadium,35587.0,N,75.02
+2024-09-17,American Family Field (Miller Park),30059.0,N,80.96
+2024-09-17,Angel Stadium,36254.0,N,75.92
+2024-09-18,American Family Field (Miller Park),30048.0,N,78.08
+2024-09-18,Angel Stadium,22757.0,D,75.92
+2024-09-19,American Family Field (Miller Park),25093.0,N,84.91999999999999
+2024-09-20,American Family Field (Miller Park),32123.0,N,87.08000000000001
+2024-09-21,American Family Field (Miller Park),35068.0,N,86.0
+2024-09-22,American Family Field (Miller Park),37612.0,D,71.06
+2024-09-27,American Family Field (Miller Park),33996.0,N,73.04
+2024-09-27,Angel Stadium,39308.0,N,78.08
+2024-09-28,American Family Field (Miller Park),39637.0,N,73.94
+2024-09-28,Angel Stadium,41560.0,N,78.98
+2024-09-29,American Family Field (Miller Park),33754.0,D,73.04
+2024-09-29,Angel Stadium,35145.0,D,80.96
+2025-03-31,American Family Field (Miller Park),41922.0,D,42.980000000000004
+2025-04-01,American Family Field (Miller Park),18008.0,N,39.92
+2025-04-02,American Family Field (Miller Park),19112.0,D,62.959999999999994
+2025-04-03,American Family Field (Miller Park),20113.0,N,51.98
+2025-04-04,American Family Field (Miller Park),23004.0,N,44.96
+2025-04-04,Angel Stadium,44749.0,N,73.04
+2025-04-05,American Family Field (Miller Park),32772.0,N,53.06
+2025-04-05,Angel Stadium,41128.0,N,80.96
+2025-04-06,American Family Field (Miller Park),25778.0,D,44.96
+2025-04-06,Angel Stadium,41480.0,D,80.96
+2025-04-14,American Family Field (Miller Park),20892.0,N,62.959999999999994
+2025-04-15,American Family Field (Miller Park),18396.0,N,51.08
+2025-04-16,American Family Field (Miller Park),22360.0,D,44.06
+2025-04-18,American Family Field (Miller Park),25008.0,N,71.96
+2025-04-18,Angel Stadium,43912.0,N,62.959999999999994
+2025-04-19,American Family Field (Miller Park),30659.0,N,57.92
+2025-04-19,Angel Stadium,44374.0,N,75.92
+2025-04-20,American Family Field (Miller Park),21512.0,D,46.94
+2025-04-20,Angel Stadium,36026.0,D,78.08
+2025-04-22,Angel Stadium,30439.0,N,69.08
+2025-04-23,Angel Stadium,31256.0,N,66.02
+2025-04-24,Angel Stadium,29060.0,N,69.08
+2025-05-01,Angel Stadium,28486.0,N,73.04
+2025-05-02,American Family Field (Miller Park),34559.0,N,51.08
+2025-05-02,Angel Stadium,29870.0,N,71.96
+2025-05-03,American Family Field (Miller Park),37335.0,N,46.04
+2025-05-03,Angel Stadium,31335.0,N,64.04
+2025-05-04,American Family Field (Miller Park),37360.0,D,55.94
+2025-05-04,Angel Stadium,37554.0,D,62.059999999999995
+2025-05-05,American Family Field (Miller Park),20306.0,N,55.04
+2025-05-06,American Family Field (Miller Park),21075.0,N,73.04
+2025-05-06,Angel Stadium,25867.0,N,64.94
+2025-05-07,American Family Field (Miller Park),26922.0,D,57.02
+2025-05-07,Angel Stadium,26646.0,N,75.02
+2025-05-08,Angel Stadium,26245.0,N,82.94
+2025-05-09,Angel Stadium,30778.0,N,93.02
+2025-05-10,Angel Stadium,27975.0,N,98.96000000000001
+2025-05-11,Angel Stadium,29460.0,D,87.08000000000001
+2025-05-16,American Family Field (Miller Park),33070.0,N,84.02
+2025-05-17,American Family Field (Miller Park),40267.0,N,66.02
+2025-05-18,American Family Field (Miller Park),30018.0,D,57.02
+2025-05-19,American Family Field (Miller Park),22319.0,N,48.02
+2025-05-20,American Family Field (Miller Park),22778.0,N,46.94
+2025-05-21,American Family Field (Miller Park),30554.0,D,46.04
+2025-05-23,Angel Stadium,28116.0,N,75.92
+2025-05-24,Angel Stadium,29301.0,N,73.94
+2025-05-25,Angel Stadium,37074.0,D,75.02
+2025-05-26,American Family Field (Miller Park),40181.0,D,60.08
+2025-05-26,Angel Stadium,43626.0,N,77.0
+2025-05-27,American Family Field (Miller Park),26489.0,N,62.959999999999994
+2025-05-27,Angel Stadium,34491.0,N,78.08
+2025-05-28,American Family Field (Miller Park),24603.0,D,59.0
+2025-05-28,Angel Stadium,36808.0,N,75.02
+2025-06-06,American Family Field (Miller Park),32298.0,N,71.06
+2025-06-06,Angel Stadium,34915.0,N,75.02
+2025-06-07,American Family Field (Miller Park),37032.0,N,69.98
+2025-06-07,Angel Stadium,29407.0,N,75.02
+2025-06-08,American Family Field (Miller Park),26265.0,D,77.0
+2025-06-08,Angel Stadium,31416.0,D,77.0
+2025-06-09,American Family Field (Miller Park),25145.0,N,66.92
+2025-06-09,Angel Stadium,24884.0,N,73.94
+2025-06-10,American Family Field (Miller Park),30028.0,N,73.04
+2025-06-10,Angel Stadium,27480.0,N,80.96
+2025-06-11,American Family Field (Miller Park),30809.0,D,87.98
+2025-06-11,Angel Stadium,21741.0,D,78.08
+2025-06-12,American Family Field (Miller Park),27687.0,N,66.92
+2025-06-13,American Family Field (Miller Park),30026.0,N,62.059999999999995
+2025-06-14,American Family Field (Miller Park),39017.0,D,64.94
+2025-06-15,American Family Field (Miller Park),40629.0,D,66.02
+2025-06-20,Angel Stadium,29580.0,N,78.08
+2025-06-21,Angel Stadium,32326.0,N,75.92
+2025-06-22,Angel Stadium,29154.0,D,78.98
+2025-06-23,American Family Field (Miller Park),26791.0,N,93.91999999999999
+2025-06-23,Angel Stadium,30137.0,N,77.0
+2025-06-24,American Family Field (Miller Park),31772.0,N,80.96
+2025-06-24,Angel Stadium,33115.0,N,78.08
+2025-06-25,American Family Field (Miller Park),42774.0,D,66.92
+2025-06-25,Angel Stadium,28301.0,D,80.96
+2025-06-27,American Family Field (Miller Park),35008.0,N,84.91999999999999
+2025-06-27,Angel Stadium,34289.0,N,80.06
+2025-06-28,American Family Field (Miller Park),32057.0,D,75.92
+2025-06-28,Angel Stadium,39623.0,N,89.06
+2025-06-29,American Family Field (Miller Park),30037.0,D,87.98
+2025-06-29,Angel Stadium,33661.0,D,87.98
+2025-07-07,American Family Field (Miller Park),35365.0,N,71.06
+2025-07-07,Angel Stadium,24382.0,N,82.94
+2025-07-08,American Family Field (Miller Park),38175.0,N,84.02
+2025-07-08,Angel Stadium,26368.0,N,89.06
+2025-07-09,American Family Field (Miller Park),33607.0,D,73.04
+2025-07-09,Angel Stadium,25462.0,N,89.06
+2025-07-10,Angel Stadium,27071.0,N,84.02
+2025-07-11,American Family Field (Miller Park),35057.0,N,75.92
+2025-07-11,Angel Stadium,35209.0,N,78.98
+2025-07-12,American Family Field (Miller Park),35015.0,D,84.02
+2025-07-12,Angel Stadium,43008.0,N,78.98
+2025-07-13,American Family Field (Miller Park),32135.0,D,80.06
+2025-07-13,Angel Stadium,26773.0,D,80.96
+2025-07-24,Angel Stadium,28532.0,N,84.02
+2025-07-25,American Family Field (Miller Park),41944.0,D,75.92
+2025-07-25,Angel Stadium,37821.0,N,78.98
+2025-07-26,American Family Field (Miller Park),38055.0,N,84.02
+2025-07-26,Angel Stadium,40836.0,N,80.06
+2025-07-27,American Family Field (Miller Park),40158.0,D,86.0
+2025-07-27,Angel Stadium,27219.0,D,82.04
+2025-07-28,American Family Field (Miller Park),41076.0,N,91.03999999999999
+2025-07-28,Angel Stadium,24538.0,N,80.06
+2025-07-29,American Family Field (Miller Park),40136.0,N,87.08000000000001
+2025-07-29,Angel Stadium,26390.0,N,82.04
+2025-07-30,American Family Field (Miller Park),42807.0,D,77.0
+2025-07-30,Angel Stadium,27162.0,N,82.94
+2025-08-01,Angel Stadium,29937.0,N,80.96
+2025-08-02,Angel Stadium,39161.0,N,82.94
+2025-08-03,Angel Stadium,30963.0,D,84.02
+2025-08-04,Angel Stadium,25754.0,N,82.04
+2025-08-05,Angel Stadium,27018.0,N,84.02
+2025-08-06,Angel Stadium,22064.0,D,89.96000000000001
+2025-08-08,American Family Field (Miller Park),43469.0,N,89.96000000000001
+2025-08-09,American Family Field (Miller Park),40156.0,N,93.91999999999999
+2025-08-10,American Family Field (Miller Park),42461.0,D,80.06
+2025-08-11,American Family Field (Miller Park),30045.0,N,84.02
+2025-08-11,Angel Stadium,44571.0,N,80.96
+2025-08-12,American Family Field (Miller Park),32064.0,N,82.94
+2025-08-12,Angel Stadium,44741.0,N,80.96
+2025-08-13,American Family Field (Miller Park),40123.0,D,78.08
+2025-08-13,Angel Stadium,44893.0,N,78.98
+2025-08-18,Angel Stadium,25421.0,N,84.91999999999999
+2025-08-19,Angel Stadium,22276.0,N,87.08000000000001
+2025-08-20,Angel Stadium,27083.0,N,93.91999999999999
+2025-08-22,American Family Field (Miller Park),41716.0,N,80.06
+2025-08-22,Angel Stadium,39872.0,N,91.94
+2025-08-23,American Family Field (Miller Park),41034.0,N,78.08
+2025-08-23,Angel Stadium,44355.0,N,93.91999999999999
+2025-08-24,American Family Field (Miller Park),42053.0,D,73.04
+2025-08-24,Angel Stadium,41206.0,D,91.03999999999999
+2025-08-25,American Family Field (Miller Park),28486.0,N,69.08
+2025-08-26,American Family Field (Miller Park),32850.0,N,71.96
+2025-08-27,American Family Field (Miller Park),26176.0,N,75.92
+2025-08-28,American Family Field (Miller Park),35822.0,D,71.06
+2025-09-01,American Family Field (Miller Park),42153.0,D,73.94
+2025-09-03,American Family Field (Miller Park),28528.0,N,69.98
+2025-09-04,American Family Field (Miller Park),26583.0,D,64.94
+2025-09-05,Angel Stadium,30779.0,N,87.98
+2025-09-06,Angel Stadium,35816.0,N,89.96000000000001
+2025-09-07,Angel Stadium,33053.0,D,91.94
+2025-09-08,Angel Stadium,28824.0,N,87.98
+2025-09-09,Angel Stadium,29694.0,N,80.96
+2025-09-10,Angel Stadium,20746.0,D,80.06
+2025-09-12,American Family Field (Miller Park),40525.0,N,73.04
+2025-09-13,American Family Field (Miller Park),41807.0,N,75.02
+2025-09-14,American Family Field (Miller Park),42269.0,D,75.02
+2025-09-16,American Family Field (Miller Park),28566.0,N,78.98
+2025-09-17,American Family Field (Miller Park),28493.0,N,80.06
+2025-09-18,American Family Field (Miller Park),34261.0,N,80.06
+2025-09-23,Angel Stadium,30861.0,N,89.06
+2025-09-24,Angel Stadium,29266.0,N,87.98
+2025-09-25,Angel Stadium,35752.0,N,78.08
+2025-09-26,American Family Field (Miller Park),40316.0,N,75.02
+2025-09-26,Angel Stadium,37448.0,N,75.02
+2025-09-27,American Family Field (Miller Park),40801.0,N,84.91999999999999
+2025-09-27,Angel Stadium,36487.0,N,77.0
+2025-09-28,American Family Field (Miller Park),41055.0,D,71.06
+2025-09-28,Angel Stadium,30609.0,D,80.96
