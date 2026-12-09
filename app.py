@@ -29,6 +29,7 @@ if uploaded is None:
 else:
     raw = pd.read_csv(uploaded)
     columns = list(raw.columns)
+    st.subheader("Your file's columns")
     st.write("Tell the tool which of your columns is which.")
     names = {}
     for ours, label in NEEDED.items():
@@ -55,6 +56,7 @@ else:
     for note in notes:
         st.info(note)
 
+st.subheader("The date to price")
 st.write(f"{len(games):,} games loaded, {games['park_name'].nunique()} parks")
 
 park = st.selectbox("Park", sorted(games["park_name"].unique()))
