@@ -3,8 +3,9 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+from pricer import MIN_GAMES, estimate
+
 DATA = Path(__file__).parent / "data" / "games_weather_clean.csv"
-MIN_GAMES = 10
 
 
 @st.cache_data
@@ -23,23 +24,18 @@ weekday = st.selectbox("Weekday", ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Su
 day_night = st.selectbox("Day or night (D / N)", sorted(games["day_night"].dropna().unique()))
 temp_band = st.selectbox("Temperature band (daily high, °F)", sorted(games["temp_band"].dropna().unique()))
 
-picked = games[
-    (games["park_name"] == park)
-    & (games["month"] == month)
-    & (games["day_of_week"] == weekday)
-    & (games["day_night"] == day_night)
-    & (games["temp_band"] == temp_band)
-]
-n = len(picked)
+result = estimate(games, park, month, weekday, day_night, temp_band)
+n = result["n"]
 
 if n == 0:
-    st.warning("No games in the data match all five choices, so there is no estimate.")
-elif n < MIN_GAMES:
+    st.warning("No games in the data at this park in this month, so there is no estimate.")
+elif not result["enough"]:
     st.warning(
-        f"Only {n} comparable games (fewer than {MIN_GAMES}). "
-        f"Their average index is {picked['att_index'].mean():.3f}, but that is too few games to rely on."
+        f"Only {n} games at this park in this month (fewer than {MIN_GAMES}). "
+        f"Their average index is {result['index']:.3f}, but that is too few games to rely on."
     )
-    st.dataframe(picked)
+    st.dataframe(result["games"])
 else:
-    st.write(f"Expected attendance index: {picked['att_index'].mean():.3f}, based on {n} comparable games.")
-    st.dataframe(picked)
+    st.write(f"Expected attendance index: {result['index']:.3f}, based on {n} comparable games.")
+    st.write(f"Step {result['step']} of 6. Matched on: {result['label']}.")
+    st.dataframe(result["games"])
