@@ -75,7 +75,9 @@ if n == 0:
 elif not result["enough"]:
     st.warning(
         f"Only {n} games at this park in this month (fewer than {MIN_GAMES}). "
-        f"Their average index is {result['index']:.3f}, but that is too few games to rely on."
+        f"Their average index is {result['index']:.3f}, but that is too few games to rely on. "
+        "This average uses every game at this park in this month, "
+        "whatever the weekday or time of day you chose."
     )
     st.dataframe(result["games"])
 else:
