@@ -1,0 +1,33 @@
+column,type,meaning_and_units,source
+game_id,text,home + YYYYMMDD + game number; unique key,derived
+date,date,game date,Retrosheet field 1
+season,int,year,derived from date
+game_num,int,"0 single game, 1/2 split doubleheader",Retrosheet field 2
+day_of_week,text,Mon..Sun,Retrosheet field 3
+visitor,text,visiting team code,Retrosheet field 4
+home,text,home team code,Retrosheet field 7
+visitor_score,int,runs,Retrosheet field 10
+home_score,int,runs,Retrosheet field 11
+day_night,text,D or N,Retrosheet field 13
+park_id,text,Retrosheet park code,Retrosheet field 17
+attendance,int,tickets sold,Retrosheet field 18
+minutes,int,game length,Retrosheet field 19
+park_name,text,stadium,park_list.csv
+city,text,stadium city,park_list.csv
+roof,text,open / retractable / dome,park_list.csv
+station_id,text,NOAA GHCN-Daily station,park_bridge.csv
+station_name,text,station name,park_bridge.csv
+distance_km,float,"stadium to station, km",park_bridge.csv
+tmax_raw,int,"daily high, tenths of deg C",GHCN TMAX
+tmin_raw,int,"daily low, tenths of deg C",GHCN TMIN
+prcp_raw,int,"precipitation, tenths of mm",GHCN PRCP
+tmax_f,float,"daily high, deg F",derived from tmax_raw
+tmin_f,float,"daily low, deg F",derived from tmin_raw
+prcp_in,float,"precipitation, inches",derived from prcp_raw
+weekend,int,1 if Fri/Sat/Sun,derived
+night,int,1 if night game,derived
+month,int,calendar month,derived
+open_air,int,1 if roof == open,derived
+rainy,int,1 if prcp_in >= 0.1; blank if no weather,derived
+temp_band,text,"tmax_f in bands <60, 60-69, 70-79, 80+",derived
+att_index,float,attendance / park-season mean attendance,derived
