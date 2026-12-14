@@ -1,6 +1,6 @@
 # MLB Date Pricer
 
-FA550 capstone (Interactive Tool track), Daniel Rochell, Fall 2026. Work in progress.
+FA550 capstone (Interactive Tool track), Daniel Rochell, Fall 2026.
 
 A one-screen tool for someone buying sponsorship on a specific game date. Pick a park, month, weekday, day or night, and temperature band, and it shows the expected attendance index from comparable past games, with the number of games behind it.
 
@@ -28,11 +28,18 @@ The tool looks for past games that match your choices and needs at least 30 of t
 5. Park, month, Friday to Sunday or Monday to Thursday
 6. Park and month only
 
-The page says which step it used ("Step 4 of 6") and how many games are behind the number. If even park and month has fewer than 30 games, it shows the average with a warning. The park is never relaxed.
+The page then shows four lines:
+
+- **The expected index and the number of games behind it.**
+- **The range:** "8 in 10 of those games fell between 0.84 and 1.08." The index is an average; this line shows how far individual games fell from it.
+- **The step used** ("Step 4 of 6") and what it matched on.
+- **What was not used.** If the tool had to relax your exact weekday or ignore temperature, it says so.
+
+If even park and month has fewer than 30 games, it shows the average with a warning. The park is never relaxed.
 
 ## Does it beat a simple average?
 
-`heldout_test.py` hides the 2024 season, predicts each 2024 game from 2008 to 2023 games only, and compares the tool with the plain park-month average. To run it:
+`heldout_test.py` hides the 2024 season, predicts each 2024 game from 2010 to 2023 games only, and compares the tool with the plain park-month average. To run it:
 
        uv run python heldout_test.py
 
@@ -54,20 +61,31 @@ Your file may also have:
 - the daily high temperature in °F
 - a season label, if your league's season runs across two calendar years
 
-From these the tool works out the month, the weekday and the attendance index. If your file has no season column, each game's season is the year in its date. If it has no day or night or no temperature, the tool still runs, says that estimates ignore that input, and switches that choice off. If a required column is missing, the tool stops and says which one.
+From these the tool works out the month, the weekday and the attendance index. If your file has no season column, each game's season is the year in its date. If it has no day or night or no temperature, the tool still runs, says that estimates ignore that input, and switches that choice off. If a required column is missing, the tool cannot use the file and says which column it needs.
 
 Three small test files are in `test_files`. To check the loader against them:
 
        uv run python test_loader.py
 
-## Status (9 December 2026)
+## Files
 
-Working: loads 34,877 games (2008 to 2024, 30 parks); five inputs; the six-step rule above; the held-out 2024 test; loading another analyst's game log.
-
-Not done yet: a test by an outside person on a game log I did not clean, and the full documentation of limitations.
+| File | What it is |
+|---|---|
+| `app.py` | The page |
+| `pricer.py` | The six-step rule |
+| `loader.py` | Prepares another analyst's file |
+| `heldout_test.py`, `heldout_2024_results.csv` | The held-out 2024 test and its results |
+| `test_loader.py`, `test_files/` | The loader checks and their three test files |
+| `get_lmb.py` | Downloads the Mexican League file used to test the loader |
+| `data/games_weather_clean.csv` | The cleaned MLB games |
+| `checkin_evidence/` | Screenshots |
 
 ## Data
 
-Game logs from Retrosheet, joined to daily weather from NOAA GHCN-Daily. The cleaned file is `data/games_weather_clean.csv`. Temperature is the daily high at the city's airport, not the temperature at game time.
+Game logs from Retrosheet, joined to daily weather from NOAA GHCN-Daily. The cleaned file has 34,877 regular-season games from 2010 to 2025. The 2020 season and 2021 games before July 1 are left out because crowds were limited. It covers 36 parks: the 30 clubs' current homes, plus parks since replaced and temporary homes.
+
+Attendance is the figure each club announces, which is tickets sold. Temperature is the daily high at a nearby weather station, not the temperature at game time.
 
 The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at "www.retrosheet.org".
+
+The Mexican League file used to test the loader comes from MLB's public data service. It is not included here; `get_lmb.py` retrieves it.
