@@ -10,6 +10,14 @@ DATA = Path(__file__).parent / "data" / "games_weather_clean.csv"
 NOT_IN_FILE = "(not in my file)"
 NEEDED = {"date": "Game date", "park_name": "Park or venue", "attendance": "Attendance"}
 EXTRA = {"day_night": "Day or night", "tmax_f": "Daily high temperature (°F)", "season": "Season"}
+DROPPED = {
+    1: [],
+    2: ["temperature"],
+    3: ["day or night", "temperature"],
+    4: ["exact weekday", "temperature"],
+    5: ["exact weekday", "day or night", "temperature"],
+    6: ["weekday", "day or night", "temperature"],
+}
 
 
 @st.cache_data
@@ -20,7 +28,7 @@ def load_games():
 st.title("Date pricer")
 
 uploaded = st.file_uploader(
-    "Use your own game log (CSV). Leave this empty to use the built-in MLB games, 2008 to 2024.",
+    "Use your own game log (CSV). Leave this empty to use the built-in MLB games, 2010 to 2025.",
     type=["csv"],
 )
 
@@ -43,9 +51,9 @@ else:
 
     unchosen = [label for ours, label in NEEDED.items() if names[ours] is None]
     if unchosen:
-        st.error(
-            f"The tool cannot run until you choose a column for: {', '.join(unchosen)}. "
-            "If your file has no such column, it cannot be used."
+        st.info(
+            f"Your file is loaded. To continue, choose a column above for: {', '.join(unchosen)}. "
+            "If your file has no such column, the tool cannot use it."
         )
         st.stop()
     try:
@@ -69,18 +77,29 @@ temp_band = st.selectbox("Temperature band (daily high, °F)", bands, disabled=b
 
 result = estimate(games, park, month, weekday, day_night, temp_band)
 n = result["n"]
+games_word = "game" if n == 1 else "games"
 
 if n == 0:
     st.warning("No games in the data at this park in this month, so there is no estimate.")
 elif not result["enough"]:
     st.warning(
-        f"Only {n} games at this park in this month (fewer than {MIN_GAMES}). "
-        f"Their average index is {result['index']:.3f}, but that is too few games to rely on. "
+        f"Only {n} {games_word} at this park in this month (fewer than {MIN_GAMES}). "
+        f"The average index is {result['index']:.3f}, but that is too few games to rely on. "
         "This average uses every game at this park in this month, "
         "whatever the weekday or time of day you chose."
     )
     st.dataframe(result["games"])
 else:
+    low = result["games"]["att_index"].quantile(0.1)
+    high = result["games"]["att_index"].quantile(0.9)
+    not_used = [
+        item for item in DROPPED[result["step"]]
+        if not (item == "temperature" and bands == ["any"])
+        and not (item == "day or night" and times == ["any"])
+    ]
     st.write(f"Expected attendance index: {result['index']:.3f}, based on {n} comparable games.")
+    st.write(f"8 in 10 of those games fell between {low:.2f} and {high:.2f}.")
     st.write(f"Step {result['step']} of 6. Matched on: {result['label']}.")
+    if not_used:
+        st.write(f"Not used for this estimate: {', '.join(not_used)}.")
     st.dataframe(result["games"])
