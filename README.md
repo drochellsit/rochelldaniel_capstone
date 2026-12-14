@@ -17,6 +17,10 @@ The attendance index is a game's attendance divided by that park's average atten
 
 The first run downloads the required packages (35), then opens the tool in your browser. To stop the tool, press Ctrl+C in the terminal.
 
+If the first run stops with an error that mentions "hardlink" (this can happen when the folder is synced by OneDrive), run this instead:
+
+       uv run --link-mode=copy streamlit run app.py
+
 ## How to read the result
 
 The tool looks for past games that match your choices and needs at least 30 of them. If fewer than 30 match all five choices, it relaxes one choice at a time, in this order, and stops at the first step with 30 games:
