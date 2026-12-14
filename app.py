@@ -10,6 +10,7 @@ DATA = Path(__file__).parent / "data" / "games_weather_clean.csv"
 NOT_IN_FILE = "(not in my file)"
 NEEDED = {"date": "Game date", "park_name": "Park or venue", "attendance": "Attendance"}
 EXTRA = {"day_night": "Day or night", "tmax_f": "Daily high temperature (°F)", "season": "Season"}
+KEY_COLUMNS = ["date", "day_of_week", "day_night", "visitor", "attendance", "tmax_f", "att_index"]
 DROPPED = {
     1: [],
     2: ["temperature"],
@@ -23,6 +24,13 @@ DROPPED = {
 @st.cache_data
 def load_games():
     return pd.read_csv(DATA)
+
+
+def show_games(table):
+    if st.checkbox("Show all columns"):
+        st.dataframe(table)
+    else:
+        st.dataframe(table[[column for column in KEY_COLUMNS if column in table.columns]])
 
 
 st.title("Date pricer")
@@ -88,7 +96,7 @@ elif not result["enough"]:
         "This average uses every game at this park in this month, "
         "whatever the weekday or time of day you chose."
     )
-    st.dataframe(result["games"])
+    show_games(result["games"])
 else:
     low = result["games"]["att_index"].quantile(0.1)
     high = result["games"]["att_index"].quantile(0.9)
@@ -102,4 +110,4 @@ else:
     st.write(f"Step {result['step']} of 6. Matched on: {result['label']}.")
     if not_used:
         st.write(f"Not used for this estimate: {', '.join(not_used)}.")
-    st.dataframe(result["games"])
+    show_games(result["games"])
